@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Прогноз погоды</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Прогноз погоды</h1>
+
+    <form id="search-form" class="search">
+      <div class="input-wrap">
+        <input id="city-input" type="text" placeholder="Введите город" autocomplete="off" required>
+        <ul id="suggestions" class="suggestions hidden"></ul>
+      </div>
+      <button type="submit">Найти</button>
+    </form>
+
+    <p id="status" class="status"></p>
+
+    <section id="current" class="current hidden">
+      <h2 id="current-city"></h2>
+      <div class="current-main">
+        <span id="current-icon" class="icon"></span>
+        <span id="current-temp" class="temp"></span>
+      </div>
+      <p id="current-desc" class="desc"></p>
+      <p id="current-wind" class="wind"></p>
+    </section>
+
+    <section id="forecast" class="forecast hidden"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
